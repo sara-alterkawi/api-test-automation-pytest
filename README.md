@@ -6,13 +6,15 @@ The API under test is [JSONPlaceholder](https://jsonplaceholder.typicode.com), a
 
 ## What is tested
 
-19 automated test cases (some parametrized, so 24 test runs) for three resources:
+22 automated test cases (some parametrized, so 27 test runs) for five resources:
 
 | Area | Examples |
 |---|---|
 | `/posts` | list and single post, field names and types, content type, filtering, 404 for missing ids, create/update/patch/delete |
 | `/users` | basic fields, email format, 404 for a missing user |
 | `/comments` | comments belong to the right post, email format |
+| `/albums` | expected fields, 404 for a missing album |
+| `/todos` | the `completed` field is a boolean |
 
 Positive cases check that the API does what it should. Negative cases check that it fails correctly (for example `404` for ids that do not exist). The full list is in [docs/test_cases.md](docs/test_cases.md) and the approach is described in [docs/test_plan.md](docs/test_plan.md).
 
@@ -23,6 +25,7 @@ tests/
   conftest.py                  shared fixtures (base URL, HTTP session, helpers)
   test_posts.py                tests for /posts
   test_users_and_comments.py   tests for /users and /comments
+  test_albums_and_todos.py     tests for /albums and /todos
 docs/
   test_plan.md                 scope, approach, risks
   test_cases.md                table of all test cases
