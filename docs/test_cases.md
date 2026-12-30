@@ -21,3 +21,7 @@
 | TC-17 | Users | Negative | GET /users/99999 | 404 |
 | TC-18 | Comments | Positive | GET /posts/1/comments | 200 and every comment has `postId` 1 |
 | TC-19 | Comments | Positive | GET /comments?postId=1, check emails | Every comment has a valid email |
+| TC-20 | Albums | Positive | GET /albums/1 | 200 and fields `userId`, `id`, `title` exist |
+| TC-21 | Albums | Negative | GET /albums/99999 | 404 |
+| TC-22 | Todos | Positive | GET /todos/1, check `completed` | `completed` is a boolean |
+| TC-23 | Posts | Positive | GET /posts, check ids | Every post has a unique `id` |

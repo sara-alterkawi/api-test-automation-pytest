@@ -6,7 +6,7 @@ The API under test is [JSONPlaceholder](https://jsonplaceholder.typicode.com), a
 
 ## What is tested
 
-22 automated test cases (some parametrized, so 27 test runs) for five resources:
+23 automated tests (some parametrized, so 28 test runs) for five resources:
 
 | Area | Examples |
 |---|---|
